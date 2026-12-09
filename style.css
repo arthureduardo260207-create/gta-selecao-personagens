@@ -1,0 +1,136 @@
+/*CSS
+
+    [] Seletor (O quem eu vou mudar o estilo)
+
+    [] Propriedade ( Oque eu vou mudar)
+    ex: Cor, Tamanho.
+
+    [] Valor O valor do que eu vou mudar 
+
+    */
+
+
+    /* 
+    h1 - Seletor 
+
+    Color - Propriedade
+
+    red - Valor da propriedade
+
+    SEMPRE- TERMINAR COM ;
+
+    SEMPRE - COLOCAR : ENTRE PROPRIEDADES E VALOR 
+
+    * = TODA VEZ QUE TIVER * ESTA SE REFERINDO AO CODIGO INTEIRO 
+    
+    bottom = baixo 
+    top = cima
+    left = esquerda 
+    right = direita 
+
+*/
+
+*{
+  margin: 0;
+   box-sizing: border-box;
+   font-family: 'Bangers', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+html{
+    height: 100%;
+}
+
+body{
+    /*COLOCA UMA IMAGEM DE FUNDO */
+    background-image: url("imagens/vice\ city\ 3.0.jpeg");
+    background-size: cover;
+    background-position: center;
+}   
+
+#nome-LUCIA {
+    /*Troca a cor do texto*/
+    color:#ff3cae;
+    
+    /*Troca o tamanho do texto*/
+    font-size: 200px;
+    
+    /*Troca a pisiçao do texto do texto*/
+    position: absolute;
+    bottom: 500px;
+   
+    /*alinhamento do texto */
+    text-align: center;
+    
+    /*se n for para o centro é pq ele só esta ocupando a largura dele, tem que avisar que o espaço todo é dele.*/
+    width: 100%;/* largura */
+}
+    
+#imagem-Lucia { /*posiçao da imagemda Lucia*/
+    position: absolute;
+    bottom: 0%;
+    left: 0;
+    right: 0;
+    margin: auto;
+
+    /*altura*/
+    height: 600px;
+}
+
+.textos-laterais {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+}
+
+.Selecione-o-seu-Personagem {
+    font-size: 26px;
+    color: #ffd319
+}
+
+h1{
+    font-size: 72px;
+    color: floralwhite;
+}
+
+#descricao-personagem{
+    font-size: 24px;
+    color:aliceblue;
+}
+
+.Botoes{
+    position: absolute;
+    bottom: 40px;
+
+    /*minha caixa agr é flexivel*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+
+}
+
+.avatar{  /*Imagem dentro dos botoes*/
+    width: 60px;
+    height: 60px;
+    
+    border-radius: 50%;
+    /*arredondamento dos itens*/
+
+    /*como se encaixa */
+    object-fit: cover;
+    object-position: top;
+    border: 2px solid #ffff;
+}
+
+.Voce{
+    /*troca a cor de fundo do botao*/
+    background-color: #ffd319;
+
+    /*espaçamento interno do botao*/
+    padding:  20px;
+    
+    /*arredondamento do botao*/
+    border-radius: 50%;
+
+}

@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <!-- Fonte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+
+    <!-- Configurações gerais da página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meu seletor de personagens</title>
+
+    <!-- Arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Corpo da página -->
+    <main class="tela-personagem">
+
+        <!-- Nome do personagem -->
+        <p id="nome-LUCIA">
+            Lucia
+        </p>
+
+        <!-- Imagem principal do personagem -->
+        <img
+            src="imagens/Lúcia em pose de combate neon.png"
+            alt="Lucia"
+            id="imagem-Lucia"
+            class="imagem-personagem"
+        >
+
+        <!-- Textos laterais -->
+        <div class="textos-laterais">
+
+            <p class="Selecione-o-seu-Personagem">
+                Selecione o seu Personagem
+            </p>
+
+            <h1>
+                Não é só
+                <br> um jogo
+            </h1>
+
+            <p id="descricao-personagem">
+                Escolha uma lenda. Ou tire uma foto e se torne uma.
+            </p>
+
+        </div>
+
+        <!-- Botões para mudar de personagem -->
+        <div class="Botoes">
+
+            <!-- Botão do Jason -->
+            <img
+                onclick="escolherPersonagem('Jason', 'imagens/imagem jason 0.2.png', '#00b2c9')"
+                class="avatar"
+                src="imagens/imagem jason 0.2.png"
+                alt="Jason"
+            >
+
+            <!-- Botão da Lucia -->
+            <img
+                onclick="escolherPersonagem('Lucia', 'imagens/Lúcia em pose de combate neon.png', '#ff3cac')"
+                class="avatar"
+                src="imagens/Lúcia em pose de combate neon.png"
+                alt="Lucia"
+            >
+
+            <!-- Botão do CJ -->
+            <img
+                onclick="escolherPersonagem('CJ', 'imagens/img CJ 0.2.png', '#7ed37e')"
+                class="avatar"
+                src="imagens/img CJ 0.2.png"
+                alt="CJ"
+            >
+
+            <!-- Botão para escolher uma foto sua -->
+            <label class="Voce">
+
+                📸
+
+                <!-- 
+                    type="file" = Permite selecionar arquivos.
+                    accept="image/*" = Aceita imagens.
+                    hidden = Esconde o input.
+                    onchange = Executa uma função quando o arquivo muda.
+                    this = Representa o próprio input.
+                -->
+
+                <input
+                    type="file"
+                    accept="image/*"
+                    hidden
+                    onchange="lerFoto(this)"
+                >
+
+            </label>
+
+        </div>
+
+    </main>
+    
+    <script src="https://js.puter.com/v2/"></script>
+
+    <!-- Arquivo JavaScript -->
+    <script src="scripts.js"></script>
+
+</body>
+
+</html>
