@@ -52,7 +52,7 @@ body{
     color:#ff3cae;
     
     /*Troca o tamanho do texto*/
-    font-size: 200px;
+    font-size: 360px;
     
     /*Troca a pisiçao do texto do texto*/
     position: absolute;
@@ -73,7 +73,7 @@ body{
     margin: auto;
 
     /*altura*/
-    height: 600px;
+    height: 700px;
 }
 
 .textos-laterais {
